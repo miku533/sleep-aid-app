@@ -1,0 +1,32 @@
+:root, [data-theme="midnight"] {
+  --background-color: #0F172A;
+  --moon-color: #F1E9D2;
+  --star-color-1: #94A3B8;
+  --star-color-2: #E2E8F0;
+  --text-color: #CBD5E1;
+}
+
+[data-theme="dawn"] {
+  --background-color: #FCEABB;
+  --moon-color: #F8C471;
+  --star-color-1: #FAD7A0;
+  --star-color-2: #F9E79F;
+  --text-color: #AF601A;
+}
+
+[data-theme="ocean"] {
+  --background-color: #0B5345;
+  --moon-color: #A3E4D7;
+  --star-color-1: #76D7C4;
+  --star-color-2: #A9DFBF;
+  --text-color: #E8F8F5;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* 隐藏滚动条，让星空背景充满整个屏幕 */
+}
